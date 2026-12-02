@@ -1,0 +1,601 @@
+{
+ "v": 1,
+ "header": {
+  "name": "Mario Torres Danta",
+  "email": "mtdanta[at]outlook.com",
+  "mail": "mtdanta@outlook.com",
+  "linkedin": "mtdanta",
+  "web": "mtdanta.github.io",
+  "webUrl": {
+   "es": "https://mtdanta.github.io/es/",
+   "en": "https://mtdanta.github.io/"
+  },
+  "orcid": {
+   "es": "",
+   "en": "0009-0001-7099-7200"
+  },
+  "city": {
+   "es": "Sevilla, España",
+   "en": "Seville, Spain"
+  }
+ },
+ "pdf": {
+  "en": "Mario Torres-Danta CV.pdf",
+  "es": "Mario Torres-Danta CV ES.pdf"
+ },
+ "pages": {
+  "en": "index.html",
+  "es": "es/index.html"
+ },
+ "sections": [
+  {
+   "id": "education",
+   "title": {
+    "es": "Formación",
+    "en": "Education"
+   },
+   "kind": "entries",
+   "entries": [
+    {
+     "id": "e-grado",
+     "start": "2023",
+     "end": "2027",
+     "expected": true,
+     "title": {
+      "es": "Grado en Matemáticas",
+      "en": "B.Sc. in Mathematics"
+     },
+     "sub": {
+      "es": "Universidad de Sevilla (US), Sevilla, España",
+      "en": "University of Seville (US), Seville, Spain"
+     },
+     "desc": {
+      "es": "**Nota media actual: 8,73 / 10**  (sobre 28 asignaturas calificadas)\n**Trabajo Fin de Grado (en curso):** *Introducción a la K-teoría*. Director: Prof. Ramón J. Flores.",
+      "en": "**Current GPA: 8.73 / 10.0**  (Based on 28 graded courses)\n**Bachelor's thesis (in progress):** *Introduction to K-theory*. Supervisor: Prof. Ramón J. Flores.\n**Current study for the thesis:** topological and algebraic K-theory (Hatcher, *Vector Bundles and K-Theory*)."
+     },
+     "web": ""
+    },
+    {
+     "id": "e-grado-web",
+     "cv": false,
+     "web": "service",
+     "wo": 3,
+     "start": "2023",
+     "end": "2027",
+     "title": {
+      "es": "Grado en Matemáticas: nota media de 8,73 sobre 10",
+      "en": "B.Sc. in Mathematics, GPA 8.73/10"
+     },
+     "webSub": {
+      "es": "-",
+      "en": "-"
+     },
+     "webDesc": {
+      "es": "Matrícula de Honor en Topología, Lógica Matemática y Fundamentos, Series de Funciones e Integral de Lebesgue, Cálculo Numérico I, Ecuaciones Diferenciales Ordinarias, Teoría de la Probabilidad y Programación Matemática.",
+      "en": "Highest distinction (<i>Matrícula de Honor</i>) in Topology, Mathematical Logic and Foundations, Series of Functions and Lebesgue Integral, Numerical Analysis I, Ordinary Differential Equations, Probability Theory and Mathematical Programming."
+     }
+    }
+   ]
+  },
+  {
+   "id": "honors",
+   "title": {
+    "es": "Becas y distinciones académicas",
+    "en": "Academic Honors and Distinctions"
+   },
+   "kind": "entries",
+   "entries": [
+    {
+     "id": "h-colab",
+     "start": "2026",
+     "end": "2027",
+     "title": {
+      "es": "Beca de Colaboración, Gobierno de España",
+      "en": "Collaboration Grant (*Beca de Colaboración*), Spanish Government"
+     },
+     "desc": {
+      "es": "Beca competitiva de iniciación a la investigación para estudiantes de último curso, desarrollada en un departamento universitario.",
+      "en": "Merit-based national grant for final-year undergraduates to carry out research in a university department."
+     },
+     "web": "service",
+     "wo": 2,
+     "webNoDesc": true
+    },
+    {
+     "id": "h-erasmus",
+     "start": "2026",
+     "title": {
+      "es": "",
+      "en": "Erasmus+ Traineeship Grant (research stay in Copenhagen), University of Seville"
+     }
+    },
+    {
+     "id": "h-fusrp",
+     "start": "2026",
+     "title": {
+      "es": "",
+      "en": "Fields Undergraduate Summer Research Program (FUSRP), selected participant"
+     }
+    },
+    {
+     "id": "h-mh",
+     "cols2": true,
+     "title": {
+      "es": "",
+      "en": ""
+     },
+     "web": "",
+     "desc": {
+      "es": "**Matrícula de Honor** en varias asignaturas, entre ellas:\n- **Topología (10)**\n- **Lógica Matemática y Fundamentos (10)**\n- **Series de Funciones e Integral de Lebesgue (10)**\n- **Cálculo Numérico I (9,5)**\n- **Ecuaciones Diferenciales Ordinarias (9,4)**\n- **Teoría de la Probabilidad (9,4)**\n- **Programación Matemática (9,2)**\n*Sobresaliente, entre otras, en Geometría Local de Curvas y Superficies (10), Estructuras Algebraicas, Funciones de Una Variable Compleja, Álgebra Lineal y Geometría II y Matemática Discreta.*",
+      "en": "Awarded **\"Matrícula de Honor\" (Highest Distinction)** in seven courses:\n- **Topology (10.0)**\n- **Mathematical Logic and Foundations (10.0)**\n- **Series of Functions and Lebesgue Integral (10.0)**\n- **Numerical Analysis I (9.5)**\n- **Ordinary Differential Equations (9.4)**\n- **Probability Theory (9.4)**\n- **Mathematical Programming (9.2)**\n*Additional \"Sobresaliente\" (A-Grade) in courses such as Local Geometry of Curves and Surfaces (10.0), Algebraic Structures, Functions of a Complex Variable, Linear Algebra and Geometry II, Discrete Mathematics.*"
+     }
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": {
+    "es": "Experiencia investigadora",
+    "en": "Research Experience"
+   },
+   "kind": "entries",
+   "sep": true,
+   "web": "research",
+   "entries": [
+    {
+     "id": "r-cph",
+     "start": "2026-08",
+     "end": "2026-09",
+     "title": {
+      "es": "Estudiante visitante e investigador de grado",
+      "en": "Visiting Student & Undergraduate Researcher"
+     },
+     "sub": {
+      "es": "Universidad de Copenhague, Dinamarca",
+      "en": "University of Copenhagen, Denmark"
+     },
+     "desc": {
+      "es": "**Proyecto:** mapping class groups de recubrimientos ramificados de superficies con grupo de automorfismos abeliano finito. Identificación de los grupos levantable y simétrico con grupos de trenzas mixtos, levantamientos explícitos de un sistema de generadores y resultados de estabilidad homológica. Manuscrito en preparación (ver abajo).\n**Supervisora:** Prof.ª Nathalie Wahl",
+      "en": "**Project:** Mapping class groups of finite abelian branched covers of surfaces. Identified the liftable and symmetric mapping class groups with mixed braid groups, described the lifts explicitly via chain twists and roots of multitwists, derived homological stability results, and showed that it is a mixed braid group if and only if the deck group is abelian. Resulted in a manuscript in preparation (see below).\n**Supervisor:** Prof. Nathalie Wahl"
+     },
+     "webTitle": {
+      "es": "Estancia de investigación",
+      "en": ""
+     },
+     "webDesc": {
+      "es": "Mapping class groups de recubrimientos ramificados de superficies con grupo de automorfismos abeliano finito. Identificación de los grupos levantable y simétrico con grupos de trenzas mixtos, levantamientos explícitos de un sistema de generadores y resultados de estabilidad homológica. El trabajo está recogido en un <a href=\"#publications\">manuscrito en preparación</a>.",
+      "en": "Mapping class groups of finite abelian branched covers of surfaces. Identified the liftable and symmetric mapping class groups with mixed braid groups, gave explicit lifts of a generating set, and derived homological stability results. Resulted in a <a href=\"#publications\">manuscript in preparation</a>."
+     },
+     "webSup": {
+      "es": "Dirigido por la Prof.&nbsp;Nathalie Wahl",
+      "en": "Supervised by Prof.&nbsp;Nathalie Wahl"
+     }
+    },
+    {
+     "id": "r-fields",
+     "start": "2026-06",
+     "end": "2026-07",
+     "title": {
+      "es": "Investigador de grado del programa FUSRP",
+      "en": "FUSRP Undergraduate Researcher"
+     },
+     "sub": {
+      "es": "The Fields Institute for Research in Mathematical Sciences, Toronto, Canadá",
+      "en": "The Fields Institute for Research in Mathematical Sciences, Toronto, Canada"
+     },
+     "desc": {
+      "es": "**Proyecto:** funciones simétricas de Laurent, que extienden las funciones simétricas clásicas a las representaciones racionales de los grupos lineales generales. Estudio de su estructura de anillo, construcción de bases ortonormales para el producto de Hall y aplicación a las representaciones de $\\mathrm{GL}_n$ y $\\mathrm{GL}_\\infty$. Preprint (ver abajo).\n**Supervisores:** Prof. Alistair Savage y Dr. Yaolong Shen",
+      "en": "**Project:** Laurent symmetric functions, which extend classical symmetric functions to the rational representations of general linear groups. Studied their ring structure, constructed orthonormal bases for the Hall inner product, and applied them to representations of $\\mathrm{GL}_n$ and $\\mathrm{GL}_\\infty$. Resulted in a preprint (see below).\n**Supervisors:** Prof. Alistair Savage and Dr. Yaolong Shen"
+     },
+     "webTitle": {
+      "es": "Estancia de investigación (programa FUSRP)",
+      "en": ""
+     },
+     "webDesc": {
+      "es": "Funciones simétricas de Laurent: la generalización de las funciones simétricas clásicas que permite tratar las representaciones racionales de los grupos lineales. Estudio de su estructura de anillo, construcción de bases ortonormales para el producto de Hall y aplicación a las representaciones de GL<sub><i>n</i></sub> y GL<sub>&infin;</sub>. El resultado es un <a href=\"#publications\">preprint</a> en arXiv.",
+      "en": "Laurent symmetric functions, which extend classical symmetric functions to the rational representations of general linear groups. Studied their ring structure, constructed orthonormal bases for the Hall inner product, and applied them to representations of GL<sub><i>n</i></sub> and GL<sub>&infin;</sub>. Resulted in a <a href=\"#publications\">preprint</a>."
+     },
+     "webSup": {
+      "es": "Dirigido por el Prof.&nbsp;Alistair Savage y el Dr.&nbsp;Yaolong Shen",
+      "en": "Supervised by Prof.&nbsp;Alistair Savage and Dr.&nbsp;Yaolong Shen"
+     }
+    },
+    {
+     "id": "r-tfg-web",
+     "cv": false,
+     "start": "2026",
+     "end": "2027",
+     "title": {
+      "es": "Trabajo Fin de Grado (en curso)",
+      "en": "Bachelor's Thesis (in progress)"
+     },
+     "sub": {
+      "es": "Universidad de Sevilla",
+      "en": "University of Seville"
+     },
+     "webDesc": {
+      "es": "<i>Introducción a la K-teoría</i>",
+      "en": "<i>Introduction to K-theory</i>"
+     },
+     "webSup": {
+      "es": "Dirigido por el Prof.&nbsp;Ramón J. Flores",
+      "en": "Supervised by Prof.&nbsp;Ramón J. Flores"
+     }
+    },
+    {
+     "id": "r-int25",
+     "start": "2025-09",
+     "end": "2026-06",
+     "title": {
+      "es": "Alumno interno",
+      "en": "Undergraduate Research Student (*Estudiante Interno*)"
+     },
+     "sub": {
+      "es": "Departamento de Geometría y Topología, Universidad de Sevilla",
+      "en": "Department of Geometry and Topology, University of Seville"
+     },
+     "desc": {
+      "es": "**Proyecto:** temas avanzados de Topología y Teoría de Grupos. Estudio dirigido que complementa los contenidos del grado.\n**Tutor:** Prof. Ramón J. Flores",
+      "en": "**Project:** Advanced topics in Topology and Group Theory. A guided study complementing the standard undergraduate curriculum.\n**Supervisor:** Prof. Ramón J. Flores"
+     },
+     "webTitle": {
+      "es": "Alumno colaborador",
+      "en": "Undergraduate Researcher"
+     },
+     "webDesc": {
+      "es": "Estudio dirigido de temas de topología y teoría de grupos que van más allá del temario del grado.",
+      "en": "Guided study of advanced topics in topology and group theory, complementing the standard undergraduate curriculum."
+     },
+     "webSup": {
+      "es": "Dirigido por el Prof.&nbsp;Ramón J. Flores",
+      "en": "Supervised by Prof.&nbsp;Ramón J. Flores"
+     }
+    },
+    {
+     "id": "r-int24",
+     "start": "2024-09",
+     "end": "2025-06",
+     "title": {
+      "es": "Alumno interno",
+      "en": "Undergraduate Research Student (*Estudiante Interno*)"
+     },
+     "sub": {
+      "es": "Departamento de Álgebra, Universidad de Sevilla",
+      "en": "Department of Algebra, University of Seville"
+     },
+     "desc": {
+      "es": "**Proyecto:** clasificación de las transformaciones proyectivas (homografías y homologías) de los espacios proyectivos real ($\\mathbb{P}^n(\\mathbb{R})$) y complejo ($\\mathbb{P}^n(\\mathbb{C})$).\n**Tutor:** Prof. Francisco Castro Jiménez",
+      "en": "**Project:** Classification of projective transformations (homographies and perspective collineations) of real ($\\mathbb{P}^n(\\mathbb{R})$) and complex ($\\mathbb{P}^n(\\mathbb{C})$) projective spaces.\n**Supervisor:** Prof. Francisco Castro Jiménez"
+     },
+     "webTitle": {
+      "es": "Alumno colaborador",
+      "en": "Undergraduate Researcher"
+     },
+     "webDesc": {
+      "es": "Clasificación de las transformaciones proyectivas (homografías y homologías) de los espacios proyectivos real y complejo.",
+      "en": "Classification of projective transformations (homographies and perspective collineations) of real and complex projective spaces."
+     },
+     "webSup": {
+      "es": "Dirigido por el Prof.&nbsp;Francisco Castro Jiménez",
+      "en": "Supervised by Prof.&nbsp;Francisco Castro Jiménez"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pubs",
+   "title": {
+    "es": "Publicaciones y manuscritos",
+    "en": "Publications and Manuscripts"
+   },
+   "kind": "pubs",
+   "web": "publications",
+   "entries": [
+    {
+     "id": "p-laurent",
+     "authors": {
+      "es": "H. Fernandez, E. Kleinwort, T. Li y **M. Torres-Danta**",
+      "en": "H. Fernandez, E. Kleinwort, T. Li and **M. Torres-Danta**"
+     },
+     "title": {
+      "es": "Laurent symmetric functions",
+      "en": "Laurent symmetric functions"
+     },
+     "meta": {
+      "es": "Preprint (2026)",
+      "en": "Preprint (2026)"
+     },
+     "arxiv": "2609.15690",
+     "webDesc": {
+      "es": "Bases ortonormales para el producto de Hall y aplicaciones a las representaciones de GL<sub><i>n</i></sub> y GL<sub>&infin;</sub>.",
+      "en": "Laurent symmetric functions, orthonormal bases with respect to the Hall inner product, and applications to representations of GL<sub><i>n</i></sub> and GL<sub>&infin;</sub>."
+     }
+    },
+    {
+     "id": "p-smod",
+     "authors": {
+      "es": "**M. Torres-Danta**",
+      "en": "**M. Torres-Danta**"
+     },
+     "title": {
+      "es": "The symmetric mapping class group of finite abelian branched covers",
+      "en": "The symmetric mapping class groups of finite abelian branched covers"
+     },
+     "meta": {
+      "es": "Manuscrito en preparación (2026)",
+      "en": "Manuscript in preparation (2026)"
+     }
+    }
+   ],
+   "webReverse": true
+  },
+  {
+   "id": "talks",
+   "title": {
+    "es": "Charlas",
+    "en": "Talks and Posters"
+   },
+   "kind": "entries",
+   "web": "talks",
+   "webReverse": true,
+   "entries": [
+    {
+     "id": "t-fields",
+     "start": "2026-07",
+     "title": {
+      "es": "*Laurent symmetric functions*",
+      "en": "*Laurent symmetric functions*"
+     },
+     "desc": {
+      "es": "Presentación final, Fields Undergraduate Summer Research Program, Fields Institute, Toronto.",
+      "en": "Final presentation, Fields Undergraduate Summer Research Program, Fields Institute, Toronto."
+     },
+     "webSub": {
+      "es": "Presentación final, Fields Undergraduate Summer Research Program, Fields Institute, Toronto",
+      "en": "Final presentation, Fields Undergraduate Summer Research Program, Fields Institute, Toronto"
+     },
+     "webNoDesc": true
+    },
+    {
+     "id": "t-cph",
+     "start": "2026-09",
+     "title": {
+      "es": "*Symmetric mapping class groups of finite abelian branched covers*",
+      "en": "*Symmetric mapping class groups of finite abelian branched covers*"
+     },
+     "desc": {
+      "es": "Department of Mathematical Sciences, Universidad de Copenhague.",
+      "en": "Department of Mathematical Sciences, University of Copenhagen."
+     },
+     "webSub": {
+      "es": "Department of Mathematical Sciences, Universidad de Copenhague",
+      "en": "Department of Mathematical Sciences, University of Copenhagen"
+     },
+     "webNoDesc": true
+    },
+    {
+     "id": "t-poster",
+     "start": "2027-01",
+     "title": {
+      "es": "",
+      "en": "*The symmetric mapping class groups of finite abelian branched covers* (poster)"
+     },
+     "desc": {
+      "es": "",
+      "en": "8th Congress of Young Researchers of the Royal Spanish Mathematical Society (RSME), Zaragoza (accepted)."
+     },
+     "webSub": {
+      "es": "",
+      "en": "8th Congress of Young Researchers of the Royal Spanish Mathematical Society (RSME), Zaragoza (accepted)"
+     },
+     "webNoDesc": true
+    }
+   ]
+  },
+  {
+   "id": "interests",
+   "title": {
+    "es": "Intereses de investigación",
+    "en": "Research Interests"
+   },
+   "kind": "entries",
+   "entries": [
+    {
+     "id": "i-1",
+     "title": {
+      "es": "",
+      "en": ""
+     },
+     "desc": {
+      "es": "Topología algebraica (homología, teoría de homotopía, estabilidad homológica) · Topología geométrica (mapping class groups, espacios de móduli) · K-teoría algebraica · Teoría de grupos · Teoría de categorías",
+      "en": "Algebraic Topology (Homology, Homotopy Theory, Homological Stability) · Geometric Topology (Mapping Class Groups, Moduli Spaces) · Algebraic K-Theory · Group Theory · Category Theory"
+     }
+    }
+   ]
+  },
+  {
+   "id": "service",
+   "title": {
+    "es": "Servicio académico",
+    "en": "Academic Service"
+   },
+   "kind": "entries",
+   "entries": [
+    {
+     "id": "s-zb",
+     "start": "2026-09",
+     "end": "now",
+     "title": {
+      "es": "Revisor, zbMATH Open",
+      "en": "Reviewer, zbMATH Open"
+     },
+     "desc": {
+      "es": "Reseñas de artículos de investigación recientes para la base de datos zbMATH Open.",
+      "en": "Writing reviews of recent research articles for the zbMATH Open database."
+     },
+     "web": "service",
+     "wo": 1,
+     "webTitle": {
+      "es": "Reseñador en zbMATH Open",
+      "en": ""
+     },
+     "webNoDesc": true
+    }
+   ]
+  },
+  {
+   "id": "engagement",
+   "title": {
+    "es": "Congresos",
+    "en": "Academic Engagement"
+   },
+   "kind": "entries",
+   "entries": [
+    {
+     "id": "g-bymat",
+     "start": "2025-11",
+     "title": {
+      "es": "7.º congreso ByMat (Bringing Young Mathematicians Together)",
+      "en": ""
+     },
+     "sub": {
+      "es": "Universidad de Sevilla / RSME (Real Sociedad Matemática Española)",
+      "en": ""
+     },
+     "desc": {
+      "es": "**Asistente.** Destacado: conferencias plenarias de la **Prof.ª Marithania Silvero** (teoría de nudos) y del **Prof. Alberto Rodríguez** (geometría y topología diferencial).",
+      "en": ""
+     }
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "title": {
+    "es": "Competencias",
+    "en": "Skills"
+   },
+   "kind": "entries",
+   "entries": [
+    {
+     "id": "k-1",
+     "title": {
+      "es": "",
+      "en": ""
+     },
+     "desc": {
+      "es": "- **Idiomas:** español (nativo), inglés (C1), francés (B2)\n- **Informática:** **Python** (certificado de *Santander Open Academy*), **MATLAB**, **LaTeX**, **GitHub**",
+      "en": "- **Languages:** Spanish (Native), English (C1; IELTS Academic 7.5, Nov 2026), French (B2)\n- **Computing:** **Python** (*Santander Open Academy* certificate), **MATLAB**, **LaTeX**, **GitHub**"
+     }
+    }
+   ]
+  },
+  {
+   "id": "refs",
+   "title": {
+    "es": "Referencias",
+    "en": "References"
+   },
+   "kind": "refs",
+   "entries": [
+    {
+     "id": "f-wahl",
+     "title": {
+      "es": "Prof.ª Nathalie Wahl",
+      "en": "Prof. Nathalie Wahl"
+     },
+     "sub": {
+      "es": "Catedrática, Dpto. de Ciencias Matemáticas, Universidad de Copenhague",
+      "en": "Professor, Dept. of Mathematical Sciences, University of Copenhagen"
+     },
+     "desc": {
+      "es": "Correo: wahl@math.ku.dk\nWeb: [web.math.ku.dk/~wahl](https://web.math.ku.dk/~wahl/)",
+      "en": "wahl@math.ku.dk\n[researchprofiles.ku.dk](https://researchprofiles.ku.dk/en/persons/nathalie-wahl/)"
+     }
+    },
+    {
+     "id": "f-savage",
+     "title": {
+      "es": "Prof. Alistair Savage",
+      "en": "Prof. Alistair Savage"
+     },
+     "sub": {
+      "es": "Catedrático, Dpto. de Matemáticas y Estadística, Universidad de Ottawa",
+      "en": "Professor, Dept. of Mathematics and Statistics, University of Ottawa"
+     },
+     "desc": {
+      "es": "Correo: alistair.savage@uottawa.ca\nWeb: [alistairsavage.ca](https://alistairsavage.ca/)",
+      "en": "alistair.savage@uottawa.ca\n[alistairsavage.ca](https://alistairsavage.ca/)"
+     }
+    },
+    {
+     "id": "f-flores",
+     "title": {
+      "es": "Prof. Ramón J. Flores",
+      "en": "Prof. Ramón J. Flores"
+     },
+     "sub": {
+      "es": "Profesor Titular, Dpto. de Geometría y Topología, Universidad de Sevilla",
+      "en": "Professor, Dept. of Geometry and Topology, University of Seville"
+     },
+     "desc": {
+      "es": "Correo: ramonjflores@us.es\nWeb: [personal.us.es/ramonjflores](http://personal.us.es/ramonjflores)",
+      "en": "ramonjflores@us.es\n[personal.us.es/ramonjflores](http://personal.us.es/ramonjflores)"
+     }
+    },
+    {
+     "id": "f-carriazo",
+     "title": {
+      "es": "",
+      "en": "Prof. Alfonso Carriazo"
+     },
+     "sub": {
+      "es": "",
+      "en": "Professor, Dept. of Geometry and Topology, University of Seville"
+     },
+     "desc": {
+      "es": "",
+      "en": "carriazo@us.es\n[personal.us.es/carriazo](https://personal.us.es/carriazo/)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outreach",
+   "title": {
+    "es": "Docencia y divulgación",
+    "en": "Teaching and Outreach"
+   },
+   "kind": "entries",
+   "cv": false,
+   "web": "outreach",
+   "entries": [
+    {
+     "id": "o-clases",
+     "start": "2024",
+     "end": "now",
+     "title": {
+      "es": "Clases particulares de matemáticas",
+      "en": "Private tutoring in mathematics"
+     },
+     "desc": {
+      "es": "Estudiantes de secundaria y de universidad.",
+      "en": "Secondary school and university students."
+     }
+    },
+    {
+     "id": "o-prensa",
+     "start": "2026",
+     "title": {
+      "es": "Entrevistas sobre mi investigación",
+      "en": "Interviews on my research"
+     },
+     "desc": {
+      "es": "Canal Sur Radio y prensa local, durante mis estancias de investigación en Toronto y Copenhague.",
+      "en": "Canal Sur Radio (regional public radio) and local press, during my research stays in Toronto and Copenhagen."
+     }
+    }
+   ]
+  }
+ ]
+}
