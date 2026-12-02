@@ -1,0 +1,44 @@
+# Instalado por la Centralita. Cada vez que publicas tu CV desde la app,
+# este proceso genera los PDF (español e inglés) y actualiza tu web.
+name: CV desde la Centralita
+on:
+  push:
+    paths: ['centralita/cv.json', 'centralita/cvbuild.js', 'centralita/build.mjs']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: centralita-cv
+  cancel-in-progress: true
+jobs:
+  cv:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generar LaTeX y secciones de la web
+        run: node centralita/build.mjs
+      - name: Compilar los PDF
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: |
+            cv-en.tex
+            cv-es.tex
+          working_directory: centralita/out
+      - name: Poner los PDF en su sitio
+        run: node centralita/build.mjs --copy
+      - name: Guardar en la web
+        run: |
+          git config user.name "Centralita"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "CV y web actualizados desde la Centralita"
+          git push
+      - name: Avisar a GitHub Pages para que publique ya
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true
