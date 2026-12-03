@@ -535,13 +535,17 @@
       "en": "Prof. Ramón J. Flores"
      },
      "sub": {
-      "es": "Profesor Titular, Dpto. de Geometría y Topología, Universidad de Sevilla",
+      "es": "Catedrático, Dpto. de Geometría y Topología, Universidad de Sevilla",
       "en": "Professor, Dept. of Geometry and Topology, University of Seville"
      },
      "desc": {
       "es": "Correo: ramonjflores@us.es\nWeb: [personal.us.es/ramonjflores](http://personal.us.es/ramonjflores)",
       "en": "ramonjflores@us.es\n[personal.us.es/ramonjflores](http://personal.us.es/ramonjflores)"
-     }
+     },
+     "start": "",
+     "end": "",
+     "expected": false,
+     "cols2": false
     },
     {
      "id": "f-carriazo",
@@ -550,7 +554,7 @@
       "en": "Prof. Alfonso Carriazo"
      },
      "sub": {
-      "es": "Profesor Titular, Dpto. de Geometría y Topología, Universidad de Sevilla",
+      "es": "Catedrático, Dpto. de Geometría y Topología, Universidad de Sevilla",
       "en": "Professor, Dept. of Geometry and Topology, University of Seville"
      },
      "desc": {
