@@ -27,6 +27,7 @@
   const texEsc = s => uniFix(texEsc0(s));
   // en las fórmulas, nada que lea/escriba ficheros o cambie el comportamiento de TeX
   const mathSafe = m => /\\(input|include|openin|openout|read|write|catcode|immediate|def|let|csname|usepackage|special|newcommand|renewcommand|loop|jobname)/i.test(m) || (m.match(/\{/g) || []).length !== (m.match(/\}/g) || []).length ? texEsc(m) : m;
+  const BARE_URL = /(^|[\s(])((?:https?:\/\/|www\.)[^\s<>()\u0002\u0003]*[^\s<>()\u0002\u0003.,;:!?'"])/gi;
   /** Markdown ligero → LaTeX: **negrita**, *cursiva*, $matemáticas$, [texto](url) y correos enlazados */
   function mdTex(s, inLink) {
     if (!s) return '';
@@ -35,6 +36,8 @@
       const links = [];
       const keep = (t, u) => { links.push([t, u]); return '\u0002' + (links.length - 1) + '\u0003'; };
       part = part.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => keep(t, u));
+      // direcciones escritas tal cual (https://… o www.…) también se enlazan; el texto se queda como está escrito
+      if (!inLink) part = part.replace(BARE_URL, (m, pre, u) => pre + keep(u, /^www\./i.test(u) ? 'https://' + u : u));
       if (!inLink) part = part.replace(/\b[\w.+-]+@[\w-]+(\.[\w-]+)+\b/g, m => keep(m, 'mailto:' + m));
       let o = texEsc(part).replace(/\*\*(.+?)\*\*/g, '\\textbf{$1}').replace(/\*(.+?)\*/g, '\\textit{$1}');
       o = o.replace(/"([^"]+)"/g, '``$1\'\'').replace(/\u2026/g, '\\ldots{}').replace(/\bLaTeX\b/g, '\\LaTeX{}').replace(/\b(Dept|Dpto)\. /g, '$1.\\ ').replace(/ {2,}/g, ' \\quad ');
@@ -124,6 +127,7 @@
     o = o.replace(/&lt;(\/?)(sub|sup|i|b|em|strong|br)&gt;/g, '<$1$2>').replace(/&lt;a href=&quot;((?:#|https?:\/\/)[^&\s]+)&quot;&gt;(.*?)&lt;\/a&gt;/g, (_, u, t) => `<a href="${u}"${u[0] === '#' ? '' : ' target="_blank" rel="noopener noreferrer"'}>${t}</a>`);
     o = o.replace(/&amp;(\w+|#\d+);/g, '&$1;');
     o = o.replace(/\[([^\]]+)\]\(((?:#|https?:\/\/)[^)\s]+)\)/g, (_, t, u) => `<a href="${u}"${u[0] === '#' ? '' : ' target="_blank" rel="noopener noreferrer"'}>${t}</a>`);
+    o = o.split(/(<a\b[^>]*>.*?<\/a>)/).map((x, i) => i % 2 ? x : x.replace(/(^|[\s(])((?:https?:\/\/|www\.)[^\s<>()"]*[^\s<>()".,;:!?'])/gi, (m, pre, u) => `${pre}<a href="${/^www\./i.test(u) ? 'https://' + u : u}" target="_blank" rel="noopener noreferrer">${u}</a>`)).join('');
     o = o.replace(/\*\*(.+?)\*\*/g, me ? '<span class="me">$1</span>' : '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
     o = o.replace(/\$([^$]+)\$/g, (_, m) => m.replace(/\\mathrm\{([^}]*)\}/g, '$1').replace(/_\{?([^}\s]+)\}?/g, '<sub><i>$1</i></sub>').replace(/\\infty/g, '&infin;'));
     return o.replace(/ -- /g, ' &ndash; ');
