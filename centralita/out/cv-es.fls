@@ -231,6 +231,8 @@ INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/public/mathpazo/fplmbb.tfm
 INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/adobe/palatino/pplbi8t.tfm
 INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/adobe/palatino/pplb8c.tfm
 INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/adobe/palatino/pplb8t.tfm
+INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/adobe/palatino/pplr8t.tfm
+INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/adobe/palatino/pplb8t.tfm
 INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/adobe/palatino/pplb8c.tfm
 INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/adobe/palatino/pplri8t.tfm
 INPUT /opt/texlive/texdir/texmf-dist/fonts/vf/public/mathpazo/zplmr7t.vf
@@ -239,6 +241,8 @@ INPUT /opt/texlive/texdir/texmf-dist/fonts/vf/adobe/palatino/pplbi8t.vf
 INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/adobe/palatino/pplbi8r.tfm
 INPUT /opt/texlive/texdir/texmf-dist/fonts/vf/adobe/palatino/pplb8c.vf
 INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/public/mathpazo/fplmb.tfm
+INPUT /opt/texlive/texdir/texmf-dist/fonts/vf/adobe/palatino/pplb8t.vf
+INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/adobe/palatino/pplb8r.tfm
 INPUT /opt/texlive/texdir/texmf-dist/fonts/vf/adobe/palatino/pplb8t.vf
 INPUT /opt/texlive/texdir/texmf-dist/fonts/tfm/adobe/palatino/pplb8r.tfm
 INPUT /opt/texlive/texdir/texmf-dist/fonts/vf/adobe/palatino/pplb8c.vf
