@@ -11,7 +11,7 @@
    "en": "https://mtdanta.github.io/"
   },
   "orcid": {
-   "es": "",
+   "es": "0009-0001-7099-7200",
    "en": "0009-0001-7099-7200"
   },
   "city": {
@@ -20,8 +20,8 @@
   }
  },
  "pdf": {
-  "en": "Mario Torres-Danta CV.pdf",
-  "es": "Mario Torres-Danta CV ES.pdf"
+  "es": "Mario Torres-Danta CV ES.pdf",
+  "en": "Mario Torres-Danta CV.pdf"
  },
  "pages": {
   "en": "index.html",
@@ -546,17 +546,21 @@
     {
      "id": "f-carriazo",
      "title": {
-      "es": "",
+      "es": "Prof. Alfonso Carriazo",
       "en": "Prof. Alfonso Carriazo"
      },
      "sub": {
-      "es": "",
+      "es": "Profesor Titular, Dpto. de Geometría y Topología, Universidad de Sevilla",
       "en": "Professor, Dept. of Geometry and Topology, University of Seville"
      },
      "desc": {
-      "es": "",
+      "es": "carriazo@us.es\n[personal.us.es/carriazo](https://personal.us.es/carriazo/)",
       "en": "carriazo@us.es\n[personal.us.es/carriazo](https://personal.us.es/carriazo/)"
-     }
+     },
+     "start": "",
+     "end": "",
+     "expected": false,
+     "cols2": false
     }
    ]
   },
@@ -597,5 +601,6 @@
     }
    ]
   }
- ]
+ ],
+ "syncWeb": true
 }
