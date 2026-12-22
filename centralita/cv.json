@@ -155,8 +155,8 @@
       "en": "University of Copenhagen, Denmark"
      },
      "desc": {
-      "es": "**Proyecto:** mapping class groups de recubrimientos ramificados de superficies con grupo de automorfismos abeliano finito. Identificación de los grupos levantable y simétrico con grupos de trenzas mixtos, levantamientos explícitos de un sistema de generadores y resultados de estabilidad homológica. Manuscrito en preparación (ver abajo).\n**Supervisora:** Prof.ª Nathalie Wahl",
-      "en": "**Project:** Mapping class groups of finite abelian branched covers of surfaces. Identified the liftable and symmetric mapping class groups with mixed braid groups, described the lifts explicitly via chain twists and roots of multitwists, derived homological stability results, and showed that it is a mixed braid group if and only if the deck group is abelian. Resulted in a manuscript in preparation (see below).\n**Supervisor:** Prof. Nathalie Wahl"
+      "es": "**Proyecto:** mapping class groups de recubrimientos ramificados del disco con grupo de automorfismos abeliano finito. Identificación de los grupos levantable y simétrico con grupos de trenzas mixtos, levantamientos explícitos de un sistema de generadores y resultados de estabilidad homológica. Manuscrito en preparación (ver abajo).\n**Supervisora:** Prof.ª Nathalie Wahl",
+      "en": "**Project:** Mapping class groups of finite abelian branched covers of the disk. Identified the liftable and symmetric mapping class groups with mixed braid groups, described the lifts explicitly via chain twists and roots of multitwists, derived homological stability results, and showed that the liftable group is a mixed braid group if and only if the deck group is abelian. Resulted in a manuscript in preparation (see below).\n**Supervisor:** Prof. Nathalie Wahl"
      },
      "webTitle": {
       "es": "Estancia de investigación",
@@ -225,7 +225,7 @@
     {
      "id": "r-int25",
      "start": "2025-09",
-     "end": "2026-06",
+     "end": "now",
      "title": {
       "es": "Alumno interno",
       "en": "Undergraduate Research Student (*Estudiante Interno*)"
@@ -318,7 +318,7 @@
       "en": "**M. Torres-Danta**"
      },
      "title": {
-      "es": "The symmetric mapping class group of finite abelian branched covers",
+      "es": "The symmetric mapping class groups of finite abelian branched covers",
       "en": "The symmetric mapping class groups of finite abelian branched covers"
      },
      "meta": {
@@ -332,7 +332,7 @@
   {
    "id": "talks",
    "title": {
-    "es": "Charlas",
+    "es": "Charlas y pósteres",
     "en": "Talks and Posters"
    },
    "kind": "entries",
@@ -377,15 +377,15 @@
      "id": "t-poster",
      "start": "2027-01",
      "title": {
-      "es": "",
+      "es": "*The symmetric mapping class groups of finite abelian branched covers* (póster)",
       "en": "*The symmetric mapping class groups of finite abelian branched covers* (poster)"
      },
      "desc": {
-      "es": "",
+      "es": "VIII Congreso de Jóvenes Investigadores de la RSME, Zaragoza (aceptado).",
       "en": "8th Congress of Young Researchers of the Royal Spanish Mathematical Society (RSME), Zaragoza (accepted)."
      },
      "webSub": {
-      "es": "",
+      "es": "VIII Congreso de Jóvenes Investigadores de la RSME, Zaragoza (aceptado)",
       "en": "8th Congress of Young Researchers of the Royal Spanish Mathematical Society (RSME), Zaragoza (accepted)"
      },
      "webNoDesc": true
@@ -407,8 +407,8 @@
       "en": ""
      },
      "desc": {
-      "es": "Topología algebraica (homología, teoría de homotopía, estabilidad homológica) · Topología geométrica (mapping class groups, espacios de móduli) · K-teoría algebraica · Teoría de grupos · Teoría de categorías",
-      "en": "Algebraic Topology (Homology, Homotopy Theory, Homological Stability) · Geometric Topology (Mapping Class Groups, Moduli Spaces) · Algebraic K-Theory · Group Theory · Category Theory"
+      "es": "Topología algebraica (homología, teoría de homotopía, estabilidad homológica) · Topología geométrica (mapping class groups, espacios de móduli) · K-teoría algebraica · Teoría de grupos · Teoría de categorías · Teoría de representaciones",
+      "en": "Algebraic Topology (Homology, Homotopy Theory, Homological Stability) · Geometric Topology (Mapping Class Groups, Moduli Spaces) · Algebraic K-Theory · Group Theory · Category Theory · Representation Theory"
      }
     }
    ]
@@ -606,5 +606,5 @@
    ]
   }
  ],
- "syncWeb": true
+ "syncWeb": false
 }
