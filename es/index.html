@@ -313,7 +313,7 @@
         /* Header typeface */
         .topbar nav, .topbar .lang-switch, .band h1, .band p { font-family: "EB Garamond", Garamond, Georgia, serif; font-variant: normal; font-style: normal; letter-spacing: 0; }
         .band em { font-style: normal; }
-        .band h1 { font-weight: 500; letter-spacing: -0.02em; font-size: clamp(2.7em, 6.3vw, 4.7em); }
+        .band h1 { font-weight: 500; letter-spacing: -0.02em; font-size: clamp(2.7em, 6.3vw, 4.4em); white-space: nowrap; }
         .topbar nav, .topbar .lang-switch { font-size: 1.06em; }
 
         /* ---------- One typeface for the whole page ---------- */
@@ -338,7 +338,7 @@
         .curve { position: sticky; top: 96px; display: block; pointer-events: auto; border-radius: 6px; }
         .curve svg { display: block; width: 100%; overflow: visible; }
         .curve path { fill: none; stroke: url(#ink); stroke-width: 9.5; stroke-linejoin: round; stroke-linecap: round; }
-        .band .wide { padding-left: 212px; grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr); gap: 10px 32px; }
+        .band .wide { padding-left: 212px; grid-template-columns: max-content minmax(0, 1fr); gap: 10px 48px; }
         .page { max-width: 1120px; padding-left: 212px; padding-right: 28px; padding-bottom: 190px; }
         @media (max-width: 900px) {
             .rail { position: fixed; top: auto; left: auto; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); width: 54px; }
@@ -355,6 +355,7 @@
         .curve .up { display: block; margin-top: 2px; text-align: center; font-size: 17px; line-height: 1.2; color: var(--accent); opacity: 0; transition: opacity 0.4s; }
         .curve.away .up { opacity: 0.85; } .curve.away:hover .up, .curve.away:focus-visible .up { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
         @media (max-width: 900px) { .curve .up { display: none; } }
+        @media (min-width: 901px) { .band .wide { min-height: 214px; box-sizing: border-box; } }
         .nowrap { white-space: nowrap; }
         /* Links in the text: underlined, so they stand out from the dark text */
         .page a:not(.cv-button) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, currentColor 55%, transparent); }
@@ -469,7 +470,7 @@
             </div>
             <div class="entry-place">Universidad de Copenhague, Dinamarca</div>
             <p>Mapping class groups de recubrimientos ramificados del disco con grupo de automorfismos abeliano finito. Identificación de los grupos levantable y simétrico con grupos de trenzas mixtos, levantamientos explícitos de un sistema de generadores y resultados de estabilidad homológica. El trabajo está recogido en un <a href="#publications">manuscrito en preparación</a>.</p>
-            <p class="supervisor">Dirigido por la Prof.&nbsp;<a href="https://web.math.ku.dk/~wahl/" target="_blank" rel="noopener noreferrer">Nathalie Wahl</a></p>
+            <p class="supervisor">Dirigido por la Prof.&nbsp;<a href="https://researchprofiles.ku.dk/en/persons/nathalie-wahl/" target="_blank" rel="noopener noreferrer">Nathalie Wahl</a></p>
         </div>
 
         <div class="entry">
@@ -479,7 +480,7 @@
             </div>
             <div class="entry-place">The Fields Institute for Research in Mathematical Sciences, Toronto, Canadá</div>
             <p>Funciones simétricas de Laurent: la generalización de las funciones simétricas clásicas que permite tratar las representaciones racionales de los grupos lineales. Estudio de su estructura de anillo, construcción de bases ortonormales para el producto de Hall y aplicación a las representaciones de GL<sub><i>n</i></sub> y GL<sub>&infin;</sub>. El resultado es un <a href="#publications">preprint</a> en arXiv.</p>
-            <p class="supervisor">Dirigido por el Prof.&nbsp;<a href="https://alistairsavage.ca/" target="_blank" rel="noopener noreferrer">Alistair Savage</a> y el Dr.&nbsp;<a href="https://sites.google.com/virginia.edu/yaolongshen/homepage" target="_blank" rel="noopener noreferrer">Yaolong Shen</a></p>
+            <p class="supervisor">Dirigido por el Prof.&nbsp;<a href="https://alistairsavage.ca/" target="_blank" rel="noopener noreferrer">Alistair Savage</a> y el Dr.&nbsp;<a href="https://yaolong-shen-mathematics.yaolongshen3555.chatgpt.site/" target="_blank" rel="noopener noreferrer">Yaolong Shen</a></p>
         </div>
 
         <div class="entry">
@@ -489,7 +490,7 @@
             </div>
             <div class="entry-place">Universidad de Sevilla</div>
             <p><i>Introducción a la K-teoría</i></p>
-            <p class="supervisor">Dirigido por el Prof.&nbsp;<a href="https://prisma.us.es/investigador/4614" target="_blank" rel="noopener noreferrer">Ramón J. Flores</a></p>
+            <p class="supervisor">Dirigido por el Prof.&nbsp;<a href="https://cluje28.wixsite.com/webderay" target="_blank" rel="noopener noreferrer">Ramón J. Flores</a></p>
         </div>
 
         <div class="entry">
@@ -499,7 +500,7 @@
             </div>
             <div class="entry-place">Departamento de Geometría y Topología, Universidad de Sevilla</div>
             <p>Estudio dirigido de temas de topología y teoría de grupos que van más allá del temario del grado.</p>
-            <p class="supervisor">Dirigido por el Prof.&nbsp;<a href="https://prisma.us.es/investigador/4614" target="_blank" rel="noopener noreferrer">Ramón J. Flores</a></p>
+            <p class="supervisor">Dirigido por el Prof.&nbsp;<a href="https://cluje28.wixsite.com/webderay" target="_blank" rel="noopener noreferrer">Ramón J. Flores</a></p>
         </div>
 
         <div class="entry">
@@ -802,7 +803,7 @@
         }
         var secs = Object.keys(SHAPES).slice(1).map(function (k) { return document.getElementById(k); }).filter(Boolean);
         function update() {
-            var k = 'home', doc = document.documentElement, r = link.getBoundingClientRect();
+            var k = 'home', doc = document.documentElement, r = path.ownerSVGElement.getBoundingClientRect();
             secs.forEach(function (s) { if (s.getBoundingClientRect().top < 150) k = s.id; });
             if (innerHeight + scrollY >= doc.scrollHeight - 4 && scrollY > 0) k = secs[secs.length - 1].id;
             morph(k);
