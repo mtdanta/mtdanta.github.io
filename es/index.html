@@ -527,6 +527,7 @@
                 <span class="me">M. Torres-Danta</span>,
                 <span class="pub-title">The symmetric mapping class groups of finite abelian branched covers</span>.
                 <span class="pub-meta">Manuscrito en preparación (2026).</span>
+                <a id="mcg-link" href="/mcg/" hidden>PDF</a>
             </li>
             <li>
                 H. Fernandez, E. Kleinwort, T. Li y <span class="me">M. Torres-Danta</span>,
@@ -842,5 +843,7 @@
         new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { t.querySelectorAll('img').forEach(function (i) { i.loading = 'eager'; }); o.disconnect(); } }, { rootMargin: '900px' }).observe(v);
     })();
 </script>
+    <script src="/mcg/destino.js"></script>
+    <script>destinoMCG().then(d => { if (d) { const a = document.getElementById('mcg-link'); a.textContent = d.label; a.hidden = false; } });</script>
 </body>
 </html>

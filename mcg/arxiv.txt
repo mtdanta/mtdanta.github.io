@@ -1,0 +1,2 @@
+Cuando el manuscrito esté en arXiv, pega su enlace en la línea de abajo y guarda. Mientras esté vacía, se abre manuscript.pdf.
+

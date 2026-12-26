@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The symmetric mapping class groups of finite abelian branched covers – Mario Torres Danta</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any">
+<style>
+@font-face { font-family: "EB Garamond"; font-weight: 400 800; font-display: swap; src: url(/fonts/eb-garamond-normal.woff2) format("woff2"); }
+@font-face { font-family: "EB Garamond"; font-style: italic; font-weight: 400 800; font-display: swap; src: url(/fonts/eb-garamond-italic.woff2) format("woff2"); }
+:root { color-scheme: light dark; --bg: #fdfdfb; --text: #222; --muted: #5d5d5d; --link: #27704f; }
+@media (prefers-color-scheme: dark) { :root { --bg: #15171c; --text: #e6e6e3; --muted: #a3a3a0; --link: #86cfa6; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 20px/1.5 "EB Garamond", Georgia, serif; }
+main { max-width: 34em; margin: 18vh auto 0; padding: 0 24px; }
+h1 { font-size: 1.5em; font-weight: 600; line-height: 1.25; margin: 0 0 .3em; }
+p { margin: 0 0 1em; } .m { color: var(--muted); } a { color: var(--link); }
+</style>
+</head>
+<body>
+<main>
+<h1>The symmetric mapping class groups of finite abelian branched covers</h1>
+<p class="m">Mario Torres Danta. Manuscript in preparation.</p>
+<p id="msg">Opening the manuscript…</p>
+<noscript><p><a href="manuscript.pdf">Open the manuscript (PDF)</a></p></noscript>
+<p><a href="/">mtdanta.github.io</a></p>
+</main>
+<script src="destino.js"></script>
+<script>
+destinoMCG().then(d => {
+  const p = document.getElementById('msg');
+  if (!d) { p.textContent = 'The manuscript will be available here soon.'; return; }
+  p.innerHTML = ''; const a = document.createElement('a');
+  a.href = d.url; a.textContent = 'Open the manuscript (' + d.label + ')'; p.append(a);
+  location.replace(d.url);
+});
+</script>
+</body>
+</html>
